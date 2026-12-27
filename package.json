@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-printpipe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for printpipe.io: HTML to PDF, screenshots, templates and e-invoices (Factur-X, ZUGFeRD, XRechnung)",
   "license": "MIT",
   "author": {
@@ -36,6 +36,9 @@
   "files": [
     "dist"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "n8n": {
     "n8nNodesApiVersion": 1,
     "strict": true,
