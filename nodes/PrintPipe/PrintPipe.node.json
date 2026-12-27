@@ -1,0 +1,11 @@
+{
+  "node": "n8n-nodes-printpipe.printPipe",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Data & Storage", "Finance & Accounting"],
+  "resources": {
+    "credentialDocumentation": [{ "url": "https://printpipe.io/docs" }],
+    "primaryDocumentation": [{ "url": "https://github.com/printpipe-io/n8n-nodes-printpipe" }]
+  },
+  "alias": ["PDF", "HTML to PDF", "Screenshot", "Invoice", "E-Invoice", "ZUGFeRD", "Factur-X", "XRechnung"]
+}

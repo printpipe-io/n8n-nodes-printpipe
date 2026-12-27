@@ -1,0 +1,38 @@
+# Publishes to npm, with provenance (n8n verifies only nodes published this way), when a version tag
+# (0.1.0) is pushed.
+#
+# npm needs one of these, once:
+# - a trusted publisher in the package's settings on npmjs.com (GitHub Actions, workflow publish.yml).
+#   Only possible once the package exists.
+# - for the first version: a granular access token as the repository secret NPM_TOKEN. Delete it afterwards.
+name: Publish
+
+on:
+  push:
+    tags: ['*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm test
+      # In CI, `release` lints, builds and publishes the tagged version.
+      - run: |
+          if [ -n "$NPM_TOKEN" ]; then npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"; fi
+          npm run release
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

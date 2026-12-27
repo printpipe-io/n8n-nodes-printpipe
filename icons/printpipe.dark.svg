@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 77.5 495 495" role="img" aria-label="printpipe.io">
+  <title>printpipe.io</title>
+  <defs>
+    <linearGradient id="pp-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3C276"/>
+      <stop offset=".55" stop-color="#E5873A"/>
+      <stop offset="1" stop-color="#D9483B"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="50" y="243" width="122" height="26" fill="#F8D9A1"/>
+    <rect x="50" y="287" width="122" height="27" fill="#E5873A"/>
+    <rect x="50" y="331" width="122" height="29" fill="#D9483B"/>
+    <path fill="url(#pp-accent)" d="M248 161H378C450 161 505 216 505 283C505 350 450 403 378 403H301V490H230V362H212V198C212 178 228 161 248 161Z"/>
+    <path fill="none" stroke="#2B2B31" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M206 237H392A43 43 0 0 1 392 323H332C292 323 263 344 252 381"/>
+    <ellipse cx="199" cy="292" rx="30" ry="66" fill="#EDA74D" stroke="#2B2B31" stroke-width="9"/>
+  </g>
+</svg>

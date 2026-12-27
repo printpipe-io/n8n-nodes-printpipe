@@ -1,0 +1,59 @@
+{
+  "name": "n8n-nodes-printpipe",
+  "version": "0.1.0",
+  "description": "n8n node for printpipe.io: HTML to PDF, screenshots, templates and e-invoices (Factur-X, ZUGFeRD, XRechnung)",
+  "license": "MIT",
+  "author": {
+    "name": "printpipe.io",
+    "email": "hello@printpipe.io",
+    "url": "https://printpipe.io"
+  },
+  "homepage": "https://printpipe.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/printpipe-io/n8n-nodes-printpipe.git"
+  },
+  "bugs": "https://github.com/printpipe-io/n8n-nodes-printpipe/issues",
+  "keywords": [
+    "n8n-community-node-package",
+    "html-to-pdf",
+    "pdf",
+    "screenshot",
+    "e-invoice",
+    "factur-x",
+    "zugferd",
+    "xrechnung"
+  ],
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PrintPipeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PrintPipe/PrintPipe.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.0.0",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "21.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
